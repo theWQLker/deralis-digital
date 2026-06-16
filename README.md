@@ -2,7 +2,7 @@
 
 Production website for **Deralis Digital**, a French web development agency specialising in Next.js web applications, internal tools, and automation for SMEs.
 
-Website: [deralisdigital.com](https://www.deralisdigital.com)
+Website: [deralisdigital.com](https://www.deralis.digital/)
 
 ---
 
